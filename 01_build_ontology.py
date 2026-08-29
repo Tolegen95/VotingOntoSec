@@ -168,6 +168,8 @@ n_data=len(list(onto.data_properties())); n_ind=len(list(onto.individuals()))
 
 # hierarchy depth/breadth
 import collections
+import utils.transport
+import utils.session
 parents={c:[p for p in c.is_a if p in classes] for c in classes}
 roots=[c for c in classes if not parents[c]]           # direct subclasses of Thing
 children=collections.defaultdict(list)
